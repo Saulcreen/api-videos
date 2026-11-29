@@ -1,4 +1,8 @@
 [
+// ============================================================
+//   [#DEATH NOTE]
+// ============================================================
+
   {
     "id": 1,
     "tmdbId": 13916,
@@ -369,6 +373,11 @@
     "episodio": 37,
     "idioma": "es-LA"
   },
+
+// ============================================================
+//   [#CYBERPUNK: EDGERUNNERS]
+// ============================================================
+
   {
     "id": 1,
     "tmdbId": 105248,
@@ -582,6 +591,131 @@
     "tipo": "episodio",
     "temporada": 2,
     "episodio": 10,
+    "idioma": "es-LA"
+  },
+
+// ============================================================
+//   [#FOOL NIGHT]
+// ============================================================
+
+  {
+    "id": 1,
+    "tmdbId": 326247,
+    "titulo": "Fool Night - Episodio 1",
+    "url": "https://cdn.savedly.net/zxa7fdfz",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 1,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 2,
+    "tmdbId": 326247,
+    "titulo": "Fool Night - Episodio 2",
+    "url": "https://cdn.savedly.net/f9zs2qtn",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 2,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 3,
+    "tmdbId": 326247,
+    "titulo": "Fool Night - Episodio 3",
+    "url": "https://cdn.savedly.net/hfyt9vwf",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 3,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 4,
+    "tmdbId": 326247,
+    "titulo": "Fool Night - Episodio 4",
+    "url": "https://cdn.savedly.net/x955yh2m",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 4,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 5,
+    "tmdbId": 326247,
+    "titulo": "Fool Night - Episodio 5",
+    "url": "https://cdn.savedly.net/xp3vtnbj",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 5,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 6,
+    "tmdbId": 326247,
+    "titulo": "Fool Night - Episodio 6",
+    "url": "https://cdn.savedly.net/jbzx6dtt",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 6,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 7,
+    "tmdbId": 326247,
+    "titulo": "Fool Night - Episodio 7",
+    "url": "https://cdn.savedly.net/6qtsutxc",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 7,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 8,
+    "tmdbId": 326247,
+    "titulo": "Fool Night - Episodio 8",
+    "url": "https://cdn.savedly.net/y85dx9sq",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 8,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 9,
+    "tmdbId": 326247,
+    "titulo": "Fool Night - Episodio 9",
+    "url": "https://cdn.savedly.net/bk63d3bt",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 9,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 10,
+    "tmdbId": 326247,
+    "titulo": "Fool Night - Episodio 10",
+    "url": "https://cdn.savedly.net/ha7xpk44",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 10,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 11,
+    "tmdbId": 326247,
+    "titulo": "Fool Night - Episodio 11",
+    "url": "https://cdn.savedly.net/t492xtgr",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 11,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 12,
+    "tmdbId": 326247,
+    "titulo": "Fool Night - Episodio 12",
+    "url": "https://cdn.savedly.net/p7xgqp4y",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 12,
     "idioma": "es-LA"
   }
 ]
