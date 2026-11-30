@@ -702,5 +702,130 @@
     "temporada": 1,
     "episodio": 12,
     "idioma": "es-LA"
+  },
+
+// ============================================================
+//   [#CHAINSAW MAN]
+// ============================================================
+
+  {
+    "id": 1,
+    "tmdbId": 114410,
+    "titulo": "Chainsaw Man - Episodio 1",
+    "url": "https://cdn.savedly.net/gc2883x6",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 1,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 2,
+    "tmdbId": 114410,
+    "titulo": "Chainsaw Man - Episodio 2",
+    "url": "https://cdn.savedly.net/tk9smsmw",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 2,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 3,
+    "tmdbId": 114410,
+    "titulo": "Chainsaw Man - Episodio 3",
+    "url": "https://cdn.savedly.net/ndt6aknq",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 3,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 4,
+    "tmdbId": 114410,
+    "titulo": "Chainsaw Man - Episodio 4",
+    "url": "https://cdn.savedly.net/q8xg6mfg",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 4,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 5,
+    "tmdbId": 114410,
+    "titulo": "Chainsaw Man - Episodio 5",
+    "url": "https://cdn.savedly.net/kxyf4vh8",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 5,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 6,
+    "tmdbId": 114410,
+    "titulo": "Chainsaw Man - Episodio 6",
+    "url": "https://cdn.savedly.net/tjfcmq5p",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 6,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 7,
+    "tmdbId": 114410,
+    "titulo": "Chainsaw Man - Episodio 7",
+    "url": "https://cdn.savedly.net/vdwejh4u",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 7,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 8,
+    "tmdbId": 114410,
+    "titulo": "Chainsaw Man - Episodio 8",
+    "url": "https://cdn.savedly.net/enqysxg5",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 8,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 9,
+    "tmdbId": 114410,
+    "titulo": "Chainsaw Man - Episodio 9",
+    "url": "https://cdn.savedly.net/teh562g8",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 9,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 10,
+    "tmdbId": 114410,
+    "titulo": "Chainsaw Man - Episodio 10",
+    "url": "https://cdn.savedly.net/ebx6ktgf",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 10,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 11,
+    "tmdbId": 114410,
+    "titulo": "Chainsaw Man - Episodio 11",
+    "url": "https://cdn.savedly.net/3fpsg7rf",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 11,
+    "idioma": "es-LA"
+  },
+  {
+    "id": 12,
+    "tmdbId": 114410,
+    "titulo": "Chainsaw Man - Episodio 12",
+    "url": "https://cdn.savedly.net/ts97mrkc",
+    "tipo": "episodio",
+    "temporada": 1,
+    "episodio": 12,
+    "idioma": "es-LA"
   }
 ]
