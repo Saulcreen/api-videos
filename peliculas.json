@@ -287,5 +287,23 @@
     "fuente": "directa",
     "tipo": "pelicula",
     "idioma": "es-LA"
+  },
+
+// ============================================================
+//   [#CHAINSAW MAN: ARCO DE REZE]
+// ============================================================
+
+  {
+    "id": 14,
+    "tmdbId": 1218925,
+    "titulo": "Chainsaw Man: La película - Arco de Reze",
+    "url": [
+      "https://cdn.savedly.net/tmk6vypr",
+      "https://cdn.savedly.net/t73rnt5y",
+      "https://cdn.savedly.net/pb428m3h"
+    ],
+    "fuente": "directa",
+    "tipo": "pelicula",
+    "idioma": "es-LA"
   }
 ]
