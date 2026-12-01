@@ -37,18 +37,22 @@ function parseJs(t) {
   if (!m) throw new Error('formato no reconocido');
   return JSON.parse(m[1].replace(/,(\s*[}\]])/g, '$1'));
 }
+// JSON "relajado": tus .json llevan comentarios // y comas de mas (GipaPlay los tolera), asi que aqui tambien
+function parseJson(t) {
+  return JSON.parse(t.replace(/^\uFEFF/, '').replace(/(^|[\s,\[{])\/\/.*$/gm, '$1').replace(/,(\s*[}\]])/g, '$1'));
+}
 const aLista = d => Array.isArray(d) ? d : (d.data || d.items || d.results || d.videos || d.animes || []);
 
 async function loadSource(src) {
   if (src.remote) {
     const res = await fetch(src.remote, { headers: { 'User-Agent': UA, 'Accept': 'application/json' }, signal: AbortSignal.timeout(30000) });
     if (!res.ok) throw new Error(`${src.name}: la API respondio ${res.status}`);
-    return aLista(src.js ? parseJs(await res.text()) : await res.json());
+    return aLista(src.js ? parseJs(await res.text()) : parseJson(await res.text()));
   }
   const p = path.join(__dirname, src.local);
   if (!fs.existsSync(p)) { console.warn(`(no existe ${src.local}, se omite)`); return []; }
   const txt = fs.readFileSync(p, 'utf8');
-  return aLista(src.js ? parseJs(txt) : JSON.parse(txt));
+  return aLista(src.js ? parseJs(txt) : parseJson(txt));
 }
 
 async function collect() {
