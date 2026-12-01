@@ -20,25 +20,35 @@ const CONCURRENCY = 4;
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 
 // Fuentes: por defecto tu api-videos en GitHub (Saulcreen/api-videos, rama main).
-// Se puede cambiar con VIDEOS_BASE, o ANIMES_URL / PELICULAS_URL / SERIES_URL por separado.
+// Se puede cambiar con VIDEOS_BASE, o ANIMES_URL / PELICULAS_URL / SERIES_URL / SUBANIME_URL por separado.
 const BASE = process.env.VIDEOS_BASE || 'https://raw.githubusercontent.com/Saulcreen/api-videos/main/';
 const SOURCES = [
   { name: 'animes', remote: process.env.ANIMES_URL || BASE + 'animes.json', local: 'animes.json' },
   { name: 'peliculas', remote: process.env.PELICULAS_URL || BASE + 'peliculas.json', local: 'peliculas.json' },
   // opcional: si series.json aun no esta subido al repo (404), se omite sin romper la pasada
   { name: 'series', remote: process.env.SERIES_URL || BASE + 'series.json', local: 'series.json', opcional: true },
+  // subanime.js: animes subtitulados (archivo JS con "const SUBANIME = [ ... ]"); opcional, igual que series
+  { name: 'subanime', remote: process.env.SUBANIME_URL || BASE + 'subanime.js', local: 'subanime.js', opcional: true, js: true },
 ];
+
+// Convierte el texto de un .js tipo "const X = [ ... ];" en datos (tolera comentarios // y comas de mas)
+function parseJs(t) {
+  const m = t.replace(/(^|[\s,\[{])\/\/.*$/gm, '$1').match(/=\s*([\[{][\s\S]*[\]}])\s*;?\s*$/);
+  if (!m) throw new Error('formato no reconocido');
+  return JSON.parse(m[1].replace(/,(\s*[}\]])/g, '$1'));
+}
+const aLista = d => Array.isArray(d) ? d : (d.data || d.items || d.results || d.videos || d.animes || []);
 
 async function loadSource(src) {
   if (src.remote) {
     const res = await fetch(src.remote, { headers: { 'User-Agent': UA, 'Accept': 'application/json' }, signal: AbortSignal.timeout(30000) });
     if (!res.ok) throw new Error(`${src.name}: la API respondio ${res.status}`);
-    const data = await res.json();
-    return Array.isArray(data) ? data : (data.data || data.items || data.results || []);
+    return aLista(src.js ? parseJs(await res.text()) : await res.json());
   }
   const p = path.join(__dirname, src.local);
   if (!fs.existsSync(p)) { console.warn(`(no existe ${src.local}, se omite)`); return []; }
-  return JSON.parse(fs.readFileSync(p, 'utf8'));
+  const txt = fs.readFileSync(p, 'utf8');
+  return aLista(src.js ? parseJs(txt) : JSON.parse(txt));
 }
 
 async function collect() {
@@ -54,7 +64,8 @@ async function collect() {
     for (const e of lista) {
       const urls = Array.isArray(e.url) ? e.url : [e.url];
       // series/animes por episodio: "Titulo (T1E2)" para distinguir capitulos en el log y en estado.json
-      const nombre = e.temporada && e.episodio ? `${e.titulo} (T${e.temporada}E${e.episodio})` : e.titulo;
+      let nombre = e.temporada && e.episodio ? `${e.titulo} (T${e.temporada}E${e.episodio})` : e.titulo;
+      if (src.js) nombre += ' [sub]';
       urls.forEach((u, i) => {
         if (typeof u === 'string' && u.startsWith('http'))
           items.push({ url: u, label: urls.length > 1 ? `${nombre} [parte ${i}]` : nombre });
