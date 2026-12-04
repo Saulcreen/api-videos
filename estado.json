@@ -1,22 +1,9 @@
 {
-  "revisado": "2026-12-03",
+  "revisado": "2026-12-04",
   "total": 245,
-  "ok": 243,
+  "ok": 245,
   "caidas": [],
-  "dudosas": [
-    {
-      "titulo": "Chainsaw Man - Episodio 7 (T1E7)",
-      "url": "https://cdn.savedly.net/vdwejh4u",
-      "motivo": "tiempo agotado",
-      "fallos": 1
-    },
-    {
-      "titulo": "El hotel embrujado - Criaturas monstruosas (T1E5) [parte 2]",
-      "url": "https://cdn.savedly.net/q9sphw4t",
-      "motivo": "tiempo agotado",
-      "fallos": 1
-    }
-  ],
+  "dudosas": [],
   "duraciones": {
     "https://cdn.savedly.net/gc2883x6": 1527.026,
     "https://cdn.savedly.net/tk9smsmw": 1437.103,
