@@ -1,9 +1,1162 @@
 {
   "revisado": "2027-01-01",
   "total": 245,
-  "ok": 245,
+  "ok": 53,
   "caidas": [],
-  "dudosas": [],
+  "dudosas": [
+    {
+      "titulo": "Chainsaw Man - Episodio 1 (T1E1)",
+      "url": "https://cdn.savedly.net/gc2883x6",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Chainsaw Man - Episodio 2 (T1E2)",
+      "url": "https://cdn.savedly.net/tk9smsmw",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Chainsaw Man - Episodio 3 (T1E3)",
+      "url": "https://cdn.savedly.net/ndt6aknq",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Chainsaw Man - Episodio 4 (T1E4)",
+      "url": "https://cdn.savedly.net/q8xg6mfg",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Chainsaw Man - Episodio 5 (T1E5)",
+      "url": "https://cdn.savedly.net/kxyf4vh8",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Chainsaw Man - Episodio 6 (T1E6)",
+      "url": "https://cdn.savedly.net/tjfcmq5p",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Chainsaw Man - Episodio 7 (T1E7)",
+      "url": "https://cdn.savedly.net/vdwejh4u",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Chainsaw Man - Episodio 9 (T1E9)",
+      "url": "https://cdn.savedly.net/teh562g8",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Chainsaw Man - Episodio 10 (T1E10)",
+      "url": "https://cdn.savedly.net/ebx6ktgf",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Chainsaw Man - Episodio 11 (T1E11)",
+      "url": "https://cdn.savedly.net/3fpsg7rf",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Chainsaw Man - Episodio 12 (T1E12)",
+      "url": "https://cdn.savedly.net/ts97mrkc",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Chainsaw Man: La película - Arco de Reze [parte 0]",
+      "url": "https://cdn.savedly.net/tmk6vypr",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Chainsaw Man: La película - Arco de Reze [parte 1]",
+      "url": "https://cdn.savedly.net/t73rnt5y",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners - Episodio 1 (T1E1)",
+      "url": "https://cdn.savedly.net/cw94mmez",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners - Episodio 2 (T1E2)",
+      "url": "https://cdn.savedly.net/2e9cwzz7",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners - Episodio 3 (T1E3)",
+      "url": "https://cdn.savedly.net/xarzg89s",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners - Episodio 5 (T1E5)",
+      "url": "https://cdn.savedly.net/fu6yc6hn",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners - Episodio 6 (T1E6)",
+      "url": "https://cdn.savedly.net/e49mr7v3",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners - Episodio 7 (T1E7)",
+      "url": "https://cdn.savedly.net/j3k2vuqd",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners - Episodio 9 (T1E9)",
+      "url": "https://cdn.savedly.net/9hbcchv2",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners - Episodio 10 (T1E10)",
+      "url": "https://cdn.savedly.net/wxrmfdam",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners 2 - Episodio 2 (T2E2)",
+      "url": "https://cdn.savedly.net/mh2v9jcx",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners 2 - Episodio 3 (T2E3)",
+      "url": "https://cdn.savedly.net/ksnpdxqv",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners 2 - Episodio 5 (T2E5)",
+      "url": "https://cdn.savedly.net/3wrnwp7h",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners 2 - Episodio 6 (T2E6)",
+      "url": "https://cdn.savedly.net/9prfr8a9",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners 2 - Episodio 7 (T2E7)",
+      "url": "https://cdn.savedly.net/dbkfa437",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners 2 - Episodio 8 (T2E8)",
+      "url": "https://cdn.savedly.net/mkzg2yj2",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners 2 - Episodio 9 (T2E9)",
+      "url": "https://cdn.savedly.net/nzesrg99",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Cyberpunk: Edgerunners 2 - Episodio 10 (T2E10)",
+      "url": "https://cdn.savedly.net/77bxzg4b",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 2: Confrontación (T1E2)",
+      "url": "https://cdn.savedly.net/z2xgxymb",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 3: El Trato (T1E3)",
+      "url": "https://cdn.savedly.net/evtxadae",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 5: Tácticas (T1E5)",
+      "url": "https://cdn.savedly.net/stccbefb",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 6: Desvelando (T1E6)",
+      "url": "https://cdn.savedly.net/k8xe77sj",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 7: Nublado (T1E7)",
+      "url": "https://cdn.savedly.net/bb7mq2qf",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 9: Encuentro (T1E9)",
+      "url": "https://cdn.savedly.net/az63e6yk",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 10: Duda (T1E10)",
+      "url": "https://cdn.savedly.net/qc7rcxsn",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 11: Asalto (T1E11)",
+      "url": "https://cdn.savedly.net/xhrcmb54",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 12: Amor (T1E12)",
+      "url": "https://cdn.savedly.net/4mtbyrg6",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 13: Confesión (T1E13)",
+      "url": "https://cdn.savedly.net/8zss969p",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 14: Amigo (T1E14)",
+      "url": "https://cdn.savedly.net/8vkzsfr7",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 16: Decisión (T1E16)",
+      "url": "https://cdn.savedly.net/j92bt5ju",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 17: Ejecución (T1E17)",
+      "url": "https://cdn.savedly.net/xghxtqqd",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 18: Aliado (T1E18)",
+      "url": "https://cdn.savedly.net/sdzwd3qt",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 19: Matsuda (T1E19)",
+      "url": "https://cdn.savedly.net/xbptusf6",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 20: Improvisación (T1E20)",
+      "url": "https://cdn.savedly.net/bj8kp9hc",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 21: Actuación (T1E21)",
+      "url": "https://cdn.savedly.net/8nj56vje",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 23: Duelo (T1E23)",
+      "url": "https://cdn.savedly.net/r72vkcqz",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 24: Cero (T1E24)",
+      "url": "https://cdn.savedly.net/9u66bwue",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 25: Silencio (T1E25)",
+      "url": "https://cdn.savedly.net/m2vdwbgm",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 26: Renovación (T1E26)",
+      "url": "https://cdn.savedly.net/85unm67y",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 27: Secuestro (T1E27)",
+      "url": "https://cdn.savedly.net/hr3xn93f",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 29: Padre (T1E29)",
+      "url": "https://cdn.savedly.net/r9smtqsx",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 30: Justicia (T1E30)",
+      "url": "https://cdn.savedly.net/4rduwjbx",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 32: Selección (T1E32)",
+      "url": "https://cdn.savedly.net/hk4mswrq",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 33: Desprecio (T1E33)",
+      "url": "https://cdn.savedly.net/dnwsabaq",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 35: Frenesí (T1E35)",
+      "url": "https://cdn.savedly.net/3m53d67h",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 36: Resurgimiento (T1E36)",
+      "url": "https://cdn.savedly.net/cnnxquzy",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Death Note - Episodio 37: Nuevo mundo (T1E37)",
+      "url": "https://cdn.savedly.net/uyuhs4mt",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro [parte 0]",
+      "url": "https://cdn.savedly.net/kdj3p6rt",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro [parte 3]",
+      "url": "https://cdn.savedly.net/u35zjvg7",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro [parte 5]",
+      "url": "https://cdn.savedly.net/5hw3tm9w",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro [parte 6]",
+      "url": "https://cdn.savedly.net/jfn3x4n8",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 2 [parte 1]",
+      "url": "https://cdn.savedly.net/dxjzbu8a",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 2 [parte 3]",
+      "url": "https://cdn.savedly.net/5425rzjg",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 2 [parte 4]",
+      "url": "https://cdn.savedly.net/5fu5jdts",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 2 [parte 5]",
+      "url": "https://cdn.savedly.net/shsnhfyd",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 2 [parte 6]",
+      "url": "https://cdn.savedly.net/tmhf27ee",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 3 [parte 0]",
+      "url": "https://cdn.savedly.net/9zhetw9j",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 3 [parte 1]",
+      "url": "https://cdn.savedly.net/sv7dqceg",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 3 [parte 2]",
+      "url": "https://cdn.savedly.net/dqsf2mtp",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 3 [parte 3]",
+      "url": "https://cdn.savedly.net/d8ankt7k",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 3 [parte 5]",
+      "url": "https://cdn.savedly.net/zjtcagn4",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 3 [parte 6]",
+      "url": "https://cdn.savedly.net/fkzdemjy",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 3 [parte 7]",
+      "url": "https://cdn.savedly.net/jh3refhz",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 4 [parte 3]",
+      "url": "https://cdn.savedly.net/62ntqh2f",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El Conjuro 4 [parte 4]",
+      "url": "https://cdn.savedly.net/ctqvvczd",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - ¡Cazaespectros! (T1E6) [parte 0]",
+      "url": "https://cdn.savedly.net/wjdsxr43",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - ¡Cazaespectros! (T1E6) [parte 1]",
+      "url": "https://cdn.savedly.net/md2ncf4e",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - ¡Cazaespectros! (T1E6) [parte 2]",
+      "url": "https://cdn.savedly.net/hvarjbs5",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Asuntos pendientes (T1E2) [parte 1]",
+      "url": "https://cdn.savedly.net/tyandj6p",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Bienvenidos al Undervale (T1E1) [parte 0]",
+      "url": "https://cdn.savedly.net/a3w7jann",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Bienvenidos al Undervale (T1E1) [parte 2]",
+      "url": "https://cdn.savedly.net/x2fun69x",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Cómo entrenar a tu demonio (T1E4) [parte 0]",
+      "url": "https://cdn.savedly.net/j69q7ukd",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Cómo entrenar a tu demonio (T1E4) [parte 1]",
+      "url": "https://cdn.savedly.net/myqzdsfj",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Cómo entrenar a tu demonio (T1E4) [parte 2]",
+      "url": "https://cdn.savedly.net/ebaa76fp",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Criaturas monstruosas (T1E5) [parte 0]",
+      "url": "https://cdn.savedly.net/ezu8ky6m",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Criaturas monstruosas (T1E5) [parte 1]",
+      "url": "https://cdn.savedly.net/y9wnxjxc",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Dante Crowe (T2E6) [parte 0]",
+      "url": "https://cdn.savedly.net/msq7n545",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Dante Crowe (T2E6) [parte 1]",
+      "url": "https://cdn.savedly.net/ysjm8jvn",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Dante Crowe (T2E6) [parte 2]",
+      "url": "https://cdn.savedly.net/6pes3zgy",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - El asesino de Randy (T1E3) [parte 0]",
+      "url": "https://cdn.savedly.net/p7cg2t2c",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - El asesino de Randy (T1E3) [parte 1]",
+      "url": "https://cdn.savedly.net/jdu9y476",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - El conserje (T2E7) [parte 0]",
+      "url": "https://cdn.savedly.net/kw2u7q89",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - El conserje (T2E7) [parte 1]",
+      "url": "https://cdn.savedly.net/9277akhh",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - El conserje (T2E7) [parte 2]",
+      "url": "https://cdn.savedly.net/umu3c392",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - El Esthercismo (T1E9) [parte 0]",
+      "url": "https://cdn.savedly.net/cdwdqyzv",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - El Esthercismo (T1E9) [parte 1]",
+      "url": "https://cdn.savedly.net/nmkb247h",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - El Esthercismo (T1E9) [parte 2]",
+      "url": "https://cdn.savedly.net/q66a7a2g",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - El líquido (T2E1) [parte 0]",
+      "url": "https://cdn.savedly.net/fyk9hau4",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - El líquido (T2E1) [parte 1]",
+      "url": "https://cdn.savedly.net/wrcg3t4u",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - El líquido (T2E1) [parte 2]",
+      "url": "https://cdn.savedly.net/gsb53umy",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Esther astral (T2E5) [parte 1]",
+      "url": "https://cdn.savedly.net/vp9hffag",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - La bruja (T2E3) [parte 0]",
+      "url": "https://cdn.savedly.net/qjpwwh6d",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - La bruja (T2E3) [parte 1]",
+      "url": "https://cdn.savedly.net/kvka7ddd",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - La bruja (T2E3) [parte 2]",
+      "url": "https://cdn.savedly.net/gdsggnqp",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - La fiesta (T2E2) [parte 0]",
+      "url": "https://cdn.savedly.net/v4e64jjj",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - La fiesta (T2E2) [parte 1]",
+      "url": "https://cdn.savedly.net/p3hgwhbd",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - La fiesta (T2E2) [parte 2]",
+      "url": "https://cdn.savedly.net/bgwjunm7",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - La tía Rose (T1E8) [parte 0]",
+      "url": "https://cdn.savedly.net/kzhuwg7q",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - La tía Rose (T1E8) [parte 1]",
+      "url": "https://cdn.savedly.net/fg9ruqz9",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - La tía Rose (T1E8) [parte 2]",
+      "url": "https://cdn.savedly.net/bee38jns",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - La visita (T2E8) [parte 1]",
+      "url": "https://cdn.savedly.net/5ucjv3kv",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - La visita (T2E8) [parte 2]",
+      "url": "https://cdn.savedly.net/mnvsbc4q",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Los acólitos de Abaddon (T1E10) [parte 1]",
+      "url": "https://cdn.savedly.net/ataxd9pu",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Los acólitos de Abaddon (T1E10) [parte 2]",
+      "url": "https://cdn.savedly.net/auk5t74u",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Los siete Bens (T1E7) [parte 0]",
+      "url": "https://cdn.savedly.net/5mzwaabz",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Los siete Bens (T1E7) [parte 1]",
+      "url": "https://cdn.savedly.net/7dq4ncqm",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "El hotel embrujado - Los siete Bens (T1E7) [parte 2]",
+      "url": "https://cdn.savedly.net/6kkzxdne",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 1 (T1E1) [sub]",
+      "url": "https://cdn.savedly.net/55u9bv9b",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 2 (T1E2)",
+      "url": "https://cdn.savedly.net/f9zs2qtn",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 2 (T1E2) [sub]",
+      "url": "https://cdn.savedly.net/73zdweyq",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 3 (T1E3)",
+      "url": "https://cdn.savedly.net/hfyt9vwf",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 3 (T1E3) [sub]",
+      "url": "https://cdn.savedly.net/a3v9u9qt",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 5 (T1E5)",
+      "url": "https://cdn.savedly.net/xp3vtnbj",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 5 (T1E5) [sub]",
+      "url": "https://cdn.savedly.net/r4fq5mv9",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 6 (T1E6)",
+      "url": "https://cdn.savedly.net/jbzx6dtt",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 6 (T1E6) [sub]",
+      "url": "https://cdn.savedly.net/sbdswrm8",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 7 (T1E7)",
+      "url": "https://cdn.savedly.net/6qtsutxc",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 7 (T1E7) [sub]",
+      "url": "https://cdn.savedly.net/ea6hfdeq",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 8 (T1E8)",
+      "url": "https://cdn.savedly.net/y85dx9sq",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 9 (T1E9)",
+      "url": "https://cdn.savedly.net/bk63d3bt",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 10 (T1E10)",
+      "url": "https://cdn.savedly.net/ha7xpk44",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 11 (T1E11)",
+      "url": "https://cdn.savedly.net/t492xtgr",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Fool Night - Episodio 12 (T1E12)",
+      "url": "https://cdn.savedly.net/p7xgqp4y",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "La noche del demonio [parte 0]",
+      "url": "https://cdn.savedly.net/6rmp85d3",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "La noche del demonio [parte 1]",
+      "url": "https://cdn.savedly.net/mnjw8sm7",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "La noche del demonio [parte 2]",
+      "url": "https://cdn.savedly.net/fmt8ea8h",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "La noche del demonio [parte 4]",
+      "url": "https://cdn.savedly.net/rnk5eyfq",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Obsesión [parte 0]",
+      "url": "https://cdn.savedly.net/a83gcwjh",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Obsesión [parte 2]",
+      "url": "https://cdn.savedly.net/f54qfs62",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Obsesión [parte 3]",
+      "url": "https://cdn.savedly.net/m7d7vxya",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Obsesión [parte 4]",
+      "url": "https://cdn.savedly.net/u4cjxg48",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Obsesión [parte 5]",
+      "url": "https://cdn.savedly.net/p8acmtus",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Resident Evil: Noche cero [parte 0]",
+      "url": "https://cdn.savedly.net/66hkdtv8",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Resident Evil: Noche cero [parte 1]",
+      "url": "https://cdn.savedly.net/23ydtkwc",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Resident Evil: Noche cero [parte 2]",
+      "url": "https://cdn.savedly.net/hyuabews",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Resident Evil: Noche cero [parte 3]",
+      "url": "https://cdn.savedly.net/uxaftzca",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Resident Evil: Noche cero [parte 4]",
+      "url": "https://cdn.savedly.net/qd6fmk7m",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Resident Evil: Noche cero [parte 5]",
+      "url": "https://cdn.savedly.net/qh3vx2qv",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños [parte 0]",
+      "url": "https://cdn.savedly.net/htqz5g5g",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños [parte 2]",
+      "url": "https://cdn.savedly.net/e85xt5zr",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños [parte 3]",
+      "url": "https://cdn.savedly.net/b85yheua",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños [parte 4]",
+      "url": "https://cdn.savedly.net/g7kzkngu",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños [parte 5]",
+      "url": "https://cdn.savedly.net/hxmndvph",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños [parte 6]",
+      "url": "https://cdn.savedly.net/hfb4feku",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños [parte 7]",
+      "url": "https://cdn.savedly.net/xzqnyrg3",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños 2 [parte 0]",
+      "url": "https://cdn.savedly.net/7jbbzwmf",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños 2 [parte 1]",
+      "url": "https://cdn.savedly.net/wnhzq5ms",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños 2 [parte 2]",
+      "url": "https://cdn.savedly.net/qxj68srn",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños 2 [parte 3]",
+      "url": "https://cdn.savedly.net/u4qwffwv",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños 2 [parte 4]",
+      "url": "https://cdn.savedly.net/zk8snn2b",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños 2 [parte 5]",
+      "url": "https://cdn.savedly.net/8efmvqut",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños 2 [parte 6]",
+      "url": "https://cdn.savedly.net/kfkm75z7",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños 2 [parte 7]",
+      "url": "https://cdn.savedly.net/q9txyj4d",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Son como niños 2 [parte 8]",
+      "url": "https://cdn.savedly.net/edb78n9b",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: A través del Spider-Verso [parte 0]",
+      "url": "https://cdn.savedly.net/ga84dv7v",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: A través del Spider-Verso [parte 1]",
+      "url": "https://cdn.savedly.net/dzyxhmrd",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: A través del Spider-Verso [parte 2]",
+      "url": "https://cdn.savedly.net/dhwz28bk",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: A través del Spider-Verso [parte 3]",
+      "url": "https://cdn.savedly.net/u2cfbu87",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: A través del Spider-Verso [parte 4]",
+      "url": "https://cdn.savedly.net/4xztv7ch",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: A través del Spider-Verso [parte 5]",
+      "url": "https://cdn.savedly.net/sqp3s7mn",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: A través del Spider-Verso [parte 6]",
+      "url": "https://cdn.savedly.net/y39mnhh6",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: A través del Spider-Verso [parte 8]",
+      "url": "https://cdn.savedly.net/eyj65zs4",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: A través del Spider-Verso [parte 10]",
+      "url": "https://cdn.savedly.net/39hfv5vm",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: A través del Spider-Verso [parte 11]",
+      "url": "https://cdn.savedly.net/b98ae4us",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: Brand New Day [parte 0]",
+      "url": "https://cdn.savedly.net/qnb9asar",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: Brand New Day [parte 1]",
+      "url": "https://cdn.savedly.net/6y92tfs2",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: Brand New Day [parte 2]",
+      "url": "https://cdn.savedly.net/z3r5awss",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: Brand New Day [parte 4]",
+      "url": "https://cdn.savedly.net/bmjxmes5",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: Un nuevo universo [parte 1]",
+      "url": "https://cdn.savedly.net/ezpr48ey",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: Un nuevo universo [parte 3]",
+      "url": "https://cdn.savedly.net/akjaxkvr",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Spider-Man: Un nuevo universo [parte 4]",
+      "url": "https://cdn.savedly.net/uuevt53n",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Super Mario Galaxy: La película [parte 0]",
+      "url": "https://cdn.savedly.net/j3bra2h4",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Super Mario Galaxy: La película [parte 1]",
+      "url": "https://cdn.savedly.net/zfa8rxt2",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Super Mario Galaxy: La película [parte 2]",
+      "url": "https://cdn.savedly.net/3r65c99h",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Super Mario Galaxy: La película [parte 3]",
+      "url": "https://cdn.savedly.net/dwqhtv2s",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Super Mario Galaxy: La película [parte 4]",
+      "url": "https://cdn.savedly.net/nxu539z5",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Super Mario Galaxy: La película [parte 5]",
+      "url": "https://cdn.savedly.net/cvf8hesq",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Super Mario Galaxy: La película [parte 7]",
+      "url": "https://cdn.savedly.net/pfg4gt7c",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Super Mario Galaxy: La película [parte 8]",
+      "url": "https://cdn.savedly.net/9dgazy3f",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Super Mario Galaxy: La película [parte 9]",
+      "url": "https://cdn.savedly.net/sr3qxq6e",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    },
+    {
+      "titulo": "Super Mario Galaxy: La película [parte 10]",
+      "url": "https://cdn.savedly.net/8t7ux8v5",
+      "motivo": "tiempo agotado",
+      "fallos": 1
+    }
+  ],
   "duraciones": {
     "https://cdn.savedly.net/gc2883x6": 1527.026,
     "https://cdn.savedly.net/tk9smsmw": 1437.103,
